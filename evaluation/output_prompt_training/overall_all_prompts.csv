@@ -1,0 +1,2 @@
+prompt_type,predictions,matched_predictions,false_positives,ground_truth_terms,ground_truth_retrieved,missed_ground_truth,precision,recall,f1
+ALL_9_PROMPTS,4419,95,4324,194,95,99,0.02149807648789319,0.4896907216494845,0.04118794710600476
