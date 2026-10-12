@@ -1,0 +1,482 @@
+prediction_index,ground_truth_index,patent,patent_id,claim,prompt_type,predicted_phrase,ground_truth_phrase,common_terms,common_term_count,overlap_ratio,containment_match,matched
+0,130,mitchell,"US 4,875,154",1,custom_claim_construction,path configuring means,path configuring means,configur;mean;path,3,1.0,1,1
+1,129,mitchell,"US 4,875,154",1,custom_claim_construction,means for causing,means for causing,causing;mean,2,1.0,1,1
+2,,mitchell,"US 4,875,154",3,custom_claim_construction,first junction connecting,,,0,0.0,0,0
+3,,mitchell,"US 4,875,154",4,custom_claim_construction,signal-conducting state,,,0,0.0,0,0
+4,,mitchell,"US 4,875,154",6,custom_claim_construction,system-address and system-buss-status contacts,,,0,0.0,0,0
+5,,mitchell,"US 4,875,154",11,custom_claim_construction,determining if said system address is unique,,,0,0.0,0,0
+6,,mitchell,"US 4,875,154",12,custom_claim_construction,means for terminating a link,,,0,0.0,0,0
+7,,mitchell,"US 4,875,154",19,custom_claim_construction,interconnected by a least one system buss,,,0,0.0,0,0
+8,,mitchell,"US 4,875,154",23,custom_claim_construction,coordinated relationship dependent upon the independent programming,,,0,0.0,0,0
+9,,mitchell,"US 4,875,154",25,custom_claim_construction,signal-carrying lines,,,0,0.0,0,0
+10,,mitchell,"US 4,875,154",27,custom_claim_construction,bridging means for providing coordination,,,0,0.0,0,0
+11,,glynn,"US 5,181,181 A",1,custom_claim_construction,"means for sensing position, attitude and motion",,,0,0.0,0,0
+12,,glynn,"US 5,181,181 A",1,custom_claim_construction,wireless means for communicating,,,0,0.0,0,0
+13,,glynn,"US 5,181,181 A",5,custom_claim_construction,integrator means associated with said input device,,,0,0.0,0,0
+14,,glynn,"US 5,181,181 A",8,custom_claim_construction,motion vector computing means,,,0,0.0,0,0
+15,,glynn,"US 5,181,181 A",11,custom_claim_construction,motion vector computing means responsive to said velocity signals,,,0,0.0,0,0
+16,,glynn,"US 5,181,181 A",18,custom_claim_construction,integrator means integrates,,,0,0.0,0,0
+17,,glynn,"US 5,181,181 A",21,custom_claim_construction,unique address indication to ensure communication,,,0,0.0,0,0
+18,,ebert,"US 5,507,412 A",1,custom_claim_construction,adjusting means associated with said fluid flow sources,,,0,0.0,0,0
+19,39,ebert,"US 5,507,412 A",1,custom_claim_construction,programmable control means coupled with said adjusting means,programmable control means,control;mean;programmable,3,1.0,1,1
+20,,ebert,"US 5,507,412 A",1,custom_claim_construction,data fields describing metering properties of individual fluid flows,,,0,0.0,0,0
+21,,ebert,"US 5,507,412 A",1,custom_claim_construction,selector switch means forming a part of said data input means,,,0,0.0,0,0
+22,,ebert,"US 5,507,412 A",12,custom_claim_construction,each said data field is divided into individual primary segments and secondary segments,,,0,0.0,0,0
+23,38,ebert,"US 5,507,412 A",18,custom_claim_construction,control means including a meter management mode for editing and regulating said metering parameters,control means,control;mean,2,1.0,1,1
+24,,katz,"US 5,684,863 A",3,custom_claim_construction,a limit on use with respect to each of said individual callers specifies a predetermined number of uses.,,,0,0.0,0,0
+25,,katz,"US 5,684,863 A",4,custom_claim_construction,a limit on use with respect to each of said individual callers specifies a predetermined dollar amount.,,,0,0.0,0,0
+26,,katz,"US 5,684,863 A",5,custom_claim_construction,said communication facility automatically provides called terminal digital data (DNIS) to identify a specific format from a plurality of formats for executing operations of said interface.,,,0,0.0,0,0
+27,,katz,"US 5,684,863 A",8,custom_claim_construction,said calling terminal digital data is tested to control access to said operations of the interface.,,,0,0.0,0,0
+28,,katz,"US 5,684,863 A",12,custom_claim_construction,wherein said calling order sequence is indicative of caller transaction data.,,,0,0.0,0,0
+29,,katz,"US 5,684,863 A",17,custom_claim_construction,wherein said designation means includes means for storing sequence data indicative of a calling sequence of said individual callers.,,,0,0.0,0,0
+30,,katz,"US 5,684,863 A",19,custom_claim_construction,wherein said processing means processes said answer data that is registered in combination with said answer data being provided by said individual callers.,,,0,0.0,0,0
+31,,katz,"US 5,684,863 A",22,custom_claim_construction,wherein said storage means stores caller provided digital data and voice data.,,,0,0.0,0,0
+32,,katz,"US 5,684,863 A",24,custom_claim_construction,wherein said repeated comparisons include processing of multiple personal identifying data including caller age data.,,,0,0.0,0,0
+33,,katz,"US 5,684,863 A",27,custom_claim_construction,wherein said designation means includes means for storing representations of other data provided by a caller including caller PIN number data.,,,0,0.0,0,0
+34,,katz,"US 5,684,863 A",30,custom_claim_construction,wherein said caller credit card data is verified to approve said caller.,,,0,0.0,0,0
+35,,katz,"US 5,684,863 A",31,custom_claim_construction,wherein said record means includes means for storing customer number data which is tested to determine if said customer number data indicates negative or canceled status.,,,0,0.0,0,0
+36,,katz,"US 5,684,863 A",32,custom_claim_construction,wherein said qualification structure qualifies said individual callers to provide access to at least a portion of said system.,,,0,0.0,0,0
+37,,katz,"US 5,684,863 A",36,custom_claim_construction,wherein said qualification structure qualifies said individual callers to provide access to at least a portion of said system.,,,0,0.0,0,0
+38,,katz,"US 5,684,863 A",39,custom_claim_construction,wherein said personal identification data is PIN number data.,,,0,0.0,0,0
+39,,katz,"US 5,684,863 A",42,custom_claim_construction,wherein said caller customer number data is calling number identification data automatically provided by said communication facility.,,,0,0.0,0,0
+40,,katz,"US 5,684,863 A",44,custom_claim_construction,wherein said consumable participation key is comprised of said at least two forms of distinct identification.,,,0,0.0,0,0
+41,,katz,"US 5,684,863 A",45,custom_claim_construction,wherein at least one of said at least two forms of distinct identification includes social security number data.,,,0,0.0,0,0
+42,,katz,"US 5,684,863 A",46,custom_claim_construction,wherein at least one of said at least two forms of distinct identification includes caller PIN number data.,,,0,0.0,0,0
+43,,katz,"US 5,684,863 A",47,custom_claim_construction,wherein at least one other distinct identification data comprises initials data.,,,0,0.0,0,0
+44,,katz,"US 5,684,863 A",50,custom_claim_construction,wherein said plurality of call distributors are accessed under control of call allocation routing capability of said communication facility.,,,0,0.0,0,0
+45,,katz,"US 5,684,863 A",51,custom_claim_construction,wherein said select format is one form of an order format.,,,0,0.0,0,0
+46,,katz,"US 5,684,863 A",52,custom_claim_construction,wherein said select order format is one form of a television initiated mail order operation.,,,0,0.0,0,0
+47,,katz,"US 5,684,863 A",54,custom_claim_construction,wherein an additional form of distinct identification is provided by said individual callers on-line and is stored for subsequent use.,,,0,0.0,0,0
+48,,katz,"US 5,684,863 A",56,custom_claim_construction,wherein said qualification structure further executes a test for unacceptable customer numbers based upon data developed by said remote terminals indicative of said caller customer numbers.,,,0,0.0,0,0
+49,,katz,"US 5,684,863 A",58,custom_claim_construction,wherein said qualification structure testing for credit tests said caller customer number data for unacceptable or cancelled credit status.,,,0,0.0,0,0
+50,,katz,"US 5,684,863 A",60,custom_claim_construction,wherein said personal identification data comprises caller telephone number data.,,,0,0.0,0,0
+51,,katz,"US 5,684,863 A",62,custom_claim_construction,wherein said select format is identified by said one of said plurality of different called numbers and is a distinct operating process merchandising format for processing of a customer's interactive order.,,,0,0.0,0,0
+52,,katz,"US 5,684,863 A",64,custom_claim_construction,wherein said qualification structure testing for credit further test by scoring the instant transaction for credit approval.,,,0,0.0,0,0
+53,,katz,"US 5,684,863 A",66,custom_claim_construction,whereby said individual callers enter data indicative of the item for order.,,,0,0.0,0,0
+54,,katz,"US 5,684,863 A",68,custom_claim_construction,wherein said personal identification data comprises social security number data.,,,0,0.0,0,0
+55,,katz,"US 5,684,863 A",70,custom_claim_construction,wherein said personal identification data comprises a PIN number.,,,0,0.0,0,0
+56,,katz,"US 5,684,863 A",72,custom_claim_construction,wherein said personal identification data comprises caller telephone number data.,,,0,0.0,0,0
+57,,katz,"US 5,684,863 A",74,custom_claim_construction,wherein said qualification structure qualifies said individual callers to provide access to at least a portion of said system.,,,0,0.0,0,0
+58,,katz,"US 5,684,863 A",76,custom_claim_construction,wherein said qualification structure qualifies said individual callers to provide access to at least a portion of said system.,,,0,0.0,0,0
+59,,katz,"US 5,684,863 A",78,custom_claim_construction,wherein said processing step further includes: processing at least certain of said answer data provided to questions with respect to a poll.,,,0,0.0,0,0
+60,,katz,"US 5,684,863 A",80,custom_claim_construction,wherein said participation numbers are provided in the packaging of said products.,,,0,0.0,0,0
+61,,katz,"US 5,684,863 A",82,custom_claim_construction,wherein said participation numbers are associated with an automated promotion of said products.,,,0,0.0,0,0
+62,,katz,"US 5,684,863 A",84,custom_claim_construction,wherein said participation numbers are concealed within said products.,,,0,0.0,0,0
+63,,katz,"US 5,684,863 A",86,custom_claim_construction,wherein at least a part of said calling number identification data is utilized in said processing step to test for excess use with respect to said specific operating format.,,,0,0.0,0,0
+64,,katz,"US 5,684,863 A",88,custom_claim_construction,wherein said process is for automating a promotion.,,,0,0.0,0,0
+65,,katz,"US 5,684,863 A",90,custom_claim_construction,wherein said step of qualifying based upon said limits on use takes place on-line.,,,0,0.0,0,0
+66,,katz,"US 5,684,863 A",92,custom_claim_construction,wherein said processing step further includes: processing at least certain of said answer data provided to questions with respect to a poll.,,,0,0.0,0,0
+67,,katz,"US 5,684,863 A",94,custom_claim_construction,wherein said participation numbers are provided in the packaging of said products.,,,0,0.0,0,0
+68,,katz,"US 5,684,863 A",96,custom_claim_construction,wherein said operations of the interface are in accordance with a select processing format of a plurality of processing formats identified by called terminal digital data signals (DNIS) provided automatically by said telephone communication system.,,,0,0.0,0,0
+69,,katz,"US 5,684,863 A",98,custom_claim_construction,wherein said computer generated number data is stored in said memory.,,,0,0.0,0,0
+70,,katz,"US 5,684,863 A",100,custom_claim_construction,wherein said processing step processes answer data to isolate a subset of said individual callers.,,,0,0.0,0,0
+71,,katz,"US 5,684,863 A",102,custom_claim_construction,wherein caller credit card number data is received from said individual callers as additional digital identification data or said answer data.,,,0,0.0,0,0
+72,,katz,"US 5,684,863 A",104,custom_claim_construction,wherein said computer generated number data is indicative of a calling order sequence of said individual callers.,,,0,0.0,0,0
+73,,katz,"US 5,684,863 A",106,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+74,,katz,"US 5,684,863 A",108,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+75,,katz,"US 5,684,863 A",110,custom_claim_construction,wherein said interface structure includes means to receive one called number from a plurality of called numbers (DNIS).,,,0,0.0,0,0
+76,,katz,"US 5,684,863 A",112,custom_claim_construction,wherein said called number identifies one of a plurality of formats.,,,0,0.0,0,0
+77,,katz,"US 5,684,863 A",114,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+78,,katz,"US 5,684,863 A",116,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+79,,katz,"US 5,684,863 A",118,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+80,,katz,"US 5,684,863 A",120,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+81,,katz,"US 5,684,863 A",122,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+82,,katz,"US 5,684,863 A",124,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+83,,katz,"US 5,684,863 A",126,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+84,,katz,"US 5,684,863 A",128,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+85,,katz,"US 5,684,863 A",130,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+86,,katz,"US 5,684,863 A",132,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+87,,katz,"US 5,684,863 A",134,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+88,,katz,"US 5,684,863 A",136,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+89,,katz,"US 5,684,863 A",138,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+90,,katz,"US 5,684,863 A",140,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+91,,katz,"US 5,684,863 A",142,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+92,,katz,"US 5,684,863 A",144,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+93,,katz,"US 5,684,863 A",146,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+94,,katz,"US 5,684,863 A",148,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+95,,katz,"US 5,684,863 A",150,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+96,,katz,"US 5,684,863 A",152,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+97,,katz,"US 5,684,863 A",154,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+98,,katz,"US 5,684,863 A",156,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+99,,katz,"US 5,684,863 A",158,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+100,,katz,"US 5,684,863 A",160,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+101,,katz,"US 5,684,863 A",162,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+102,,katz,"US 5,684,863 A",164,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+103,,katz,"US 5,684,863 A",166,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+104,,katz,"US 5,684,863 A",168,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+105,,katz,"US 5,684,863 A",170,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+106,,katz,"US 5,684,863 A",172,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+107,,katz,"US 5,684,863 A",174,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+108,,katz,"US 5,684,863 A",176,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+109,,katz,"US 5,684,863 A",178,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+110,,katz,"US 5,684,863 A",180,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+111,,katz,"US 5,684,863 A",182,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+112,,katz,"US 5,684,863 A",184,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+113,,katz,"US 5,684,863 A",186,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+114,,katz,"US 5,684,863 A",188,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+115,,katz,"US 5,684,863 A",190,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+116,,katz,"US 5,684,863 A",192,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+117,,katz,"US 5,684,863 A",194,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+118,,katz,"US 5,684,863 A",196,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+119,,katz,"US 5,684,863 A",198,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+120,,katz,"US 5,684,863 A",200,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+121,,katz,"US 5,684,863 A",202,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+122,,katz,"US 5,684,863 A",204,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+123,,katz,"US 5,684,863 A",206,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+124,,katz,"US 5,684,863 A",208,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+125,,katz,"US 5,684,863 A",210,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+126,,katz,"US 5,684,863 A",212,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+127,,katz,"US 5,684,863 A",214,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+128,,katz,"US 5,684,863 A",216,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+129,,katz,"US 5,684,863 A",218,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+130,,katz,"US 5,684,863 A",220,custom_claim_construction,wherein said qualification structure restricts said extent of access to a limited number of uses.,,,0,0.0,0,0
+131,,katz,"US 5,684,863 A",222,custom_claim_construction,wherein said qualification structure restricts said extent of access by each of said individual callers to a single use entitlement.,,,0,0.0,0,0
+132,144,ogram,"US 5,822,737 A",1,custom_claim_construction,means for generating an authorization indicia,means for generating an authorization indicia,authorization;generating;indicia;mean,4,1.0,1,1
+133,141,ogram,"US 5,822,737 A",1,custom_claim_construction,means for receiving customer account data and amount data,customer account data and amount data,account;amount;customer;data,4,1.0,1,1
+134,,ogram,"US 5,822,737 A",1,custom_claim_construction,self-generated transaction indicia,,,0,0.0,0,0
+135,,ogram,"US 5,822,737 A",3,custom_claim_construction,means for communicating said transaction indicia,,,0,0.0,0,0
+136,,ogram,"US 5,822,737 A",4,custom_claim_construction,means for adjusting said credit data and said deposit data,,,0,0.0,0,0
+137,,ogram,"US 5,822,737 A",6,custom_claim_construction,means for transmitting the secured data,,,0,0.0,0,0
+138,,ogram,"US 5,822,737 A",9,custom_claim_construction,means for connecting said customer computer,,,0,0.0,0,0
+139,,ogram,"US 5,822,737 A",10,custom_claim_construction,automated means for retrieving said selected return address,,,0,0.0,0,0
+140,,ogram,"US 5,822,737 A",11,custom_claim_construction,means for identifying an originating address,,,0,0.0,0,0
+141,,ogram,"US 5,822,737 A",13,custom_claim_construction,means for establishing an amount,,,0,0.0,0,0
+142,,ogram,"US 5,822,737 A",20,custom_claim_construction,automated means for retrieving said selected return address,,,0,0.0,0,0
+143,,ogram,"US 5,822,737 A",21,custom_claim_construction,automated means for identifying an originating address,,,0,0.0,0,0
+144,,ogram,"US 5,822,737 A",23,custom_claim_construction,means for establishing an amount,,,0,0.0,0,0
+145,,ogram,"US 5,822,737 A",28,custom_claim_construction,means for communicating restricted access data,,,0,0.0,0,0
+146,,brown,"US 5,875,435 A",1,custom_claim_construction,desired format,,,0,0.0,0,0
+147,,brown,"US 5,875,435 A",8,custom_claim_construction,"one or more activities selected from the group consisting of entering, deleting, reviewing, adjusting and processing",,,0,0.0,0,0
+148,,brown,"US 5,875,435 A",13,custom_claim_construction,"one or more activities selected from the group consisting of entering, deleting, reviewing, adjusting and processing",,,0,0.0,0,0
+149,,brown,"US 5,875,435 A",15,custom_claim_construction,means for generating at least one accounting report,,,0,0.0,0,0
+150,,brown,"US 5,875,435 A",16,custom_claim_construction,accrual accounting data inputs; and a second said file in said financial accounting computer for receiving cash accounting data inputs,,,0,0.0,0,0
+151,,brown,"US 5,875,435 A",18,custom_claim_construction,"means for electronically recording, collecting, processing, storing and transmitting",,,0,0.0,0,0
+152,162,schulman,"US 5,938,691 A",1,custom_claim_construction,means for transferring data,means for generating data indicative of the audio signal,data;mean,2,0.6666666666666666,0,1
+153,,schulman,"US 5,938,691 A",1,custom_claim_construction,means for generating data indicative of the audio signal,,,0,0.0,0,0
+154,,schulman,"US 5,938,691 A",1,custom_claim_construction,means for selectively monitoring at least one of the electrodes or voltages,,,0,0.0,0,0
+155,,schulman,"US 5,938,691 A",1,custom_claim_construction,means in the ICS for transmitting such ICS status indicating signals,,,0,0.0,0,0
+156,,schulman,"US 5,938,691 A",5,custom_claim_construction,means for selectively controlling the pulse width,,,0,0.0,0,0
+157,,schulman,"US 5,938,691 A",6,custom_claim_construction,means for selectively controlling the frequency,,,0,0.0,0,0
+158,,schulman,"US 5,938,691 A",9,custom_claim_construction,means for controlling the power level of transmissions,,,0,0.0,0,0
+159,,schulman,"US 5,938,691 A",13,custom_claim_construction,means for isolating electrical signals,,,0,0.0,0,0
+160,,schulman,"US 5,938,691 A",15,custom_claim_construction,means for selectively stimulating the electrodes as either unipolar or bipolar electrodes,,,0,0.0,0,0
+161,,schulman,"US 5,938,691 A",16,custom_claim_construction,means for powering down the ICS,,,0,0.0,0,0
+162,27,burns,"US 6,014,137 A",1,custom_claim_construction,aesthetically pleasing look and feel,aesthetically pleasing,aesthetically;pleasing,2,1.0,1,1
+163,,burns,"US 6,014,137 A",1,custom_claim_construction,limited variation in its on-screen characteristics,,,0,0.0,0,0
+164,,burns,"US 6,014,137 A",1,custom_claim_construction,pre-defined constraints providing element characteristics,,,0,0.0,0,0
+165,,burns,"US 6,014,137 A",1,custom_claim_construction,functionally operable for effective delivery of information,,,0,0.0,0,0
+166,,burns,"US 6,014,137 A",1,custom_claim_construction,action facilitating the viewing of at least portions,,,0,0.0,0,0
+167,,burns,"US 6,014,137 A",3,custom_claim_construction,kiosk definition table,,,0,0.0,0,0
+168,,burns,"US 6,014,137 A",5,custom_claim_construction,pre-configured pattern,,,0,0.0,0,0
+169,,burns,"US 6,014,137 A",6,custom_claim_construction,pre-configured pattern of button screen coordinates,,,0,0.0,0,0
+170,,burns,"US 6,014,137 A",8,custom_claim_construction,pre-defined interface screen element types,,,0,0.0,0,0
+171,,burns,"US 6,014,137 A",10,custom_claim_construction,formats selected from the group of information formats,,,0,0.0,0,0
+172,,burns,"US 6,014,137 A",11,custom_claim_construction,group of actions including updating the current screen,,,0,0.0,0,0
+173,53,freiberger,"US 6,034,652 A",1,custom_claim_construction,in an unobtrusive manner that does not distract a user,in an unobtrusive manner that does not distract a user,distract;doe;manner;unobtrusive;user,5,1.0,1,1
+174,,freiberger,"US 6,034,652 A",3,custom_claim_construction,in an unobtrusive manner that does not distract a user,,,0,0.0,0,0
+175,,freiberger,"US 6,034,652 A",6,custom_claim_construction,in an unobtrusive manner that does not distract a user,,,0,0.0,0,0
+176,,freiberger,"US 6,034,652 A",9,custom_claim_construction,the control option enables the user to request display of a next image,,,0,0.0,0,0
+177,,freiberger,"US 6,034,652 A",12,custom_claim_construction,the control option enables the user to prevent the display of an image,,,0,0.0,0,0
+178,,freiberger,"US 6,034,652 A",13,custom_claim_construction,a satisfaction level for a currently displayed image,,,0,0.0,0,0
+179,,freiberger,"US 6,034,652 A",24,custom_claim_construction,saturation instructions that constrain the number of times,,,0,0.0,0,0
+180,,sallette,"US 6,155,840 A",3,custom_claim_construction,smaller window using a lower data rate,,,0,0.0,0,0
+181,,sallette,"US 6,155,840 A",4,custom_claim_construction,illustrating controls for locating a plurality of data streams,,,0,0.0,0,0
+182,,sallette,"US 6,155,840 A",6,custom_claim_construction,selecting a data stream representative of video data,,,0,0.0,0,0
+183,,sallette,"US 6,155,840 A",8,custom_claim_construction,fixed size browser window,,,0,0.0,0,0
+184,,sallette,"US 6,155,840 A",11,custom_claim_construction,providing a representation of a classroom,,,0,0.0,0,0
+185,,sallette,"US 6,155,840 A",13,custom_claim_construction,color of each icon indicates a particular audience member response,,,0,0.0,0,0
+186,,sallette,"US 6,155,840 A",16,custom_claim_construction,"substantially simultaneously with, the selecting of the new remote streaming data source",,,0,0.0,0,0
+187,,sallette,"US 6,155,840 A",17,custom_claim_construction,meets hardware and software requirements,,,0,0.0,0,0
+188,,sallette,"US 6,155,840 A",22,custom_claim_construction,smaller window size and a lower data rate,,,0,0.0,0,0
+189,,sallette,"US 6,155,840 A",26,custom_claim_construction,source of streaming content representative of graphical information is pre-recorded,,,0,0.0,0,0
+190,,horne,"US 6,313,749 B1",1,custom_claim_construction,physiological reference model of driver or operator circadian rhythm pattern(s),,,0,0.0,0,0
+191,75,horne,"US 6,313,749 B1",1,custom_claim_construction,computational means for weighting the operational model according to time of day,weighting the operational model according to time of day,according;day;model;operational;time;weighting,6,1.0,1,1
+192,,horne,"US 6,313,749 B1",10,custom_claim_construction,weighing that computation according to time of day,,,0,0.0,0,0
+193,,cuervo,"US 6,405,182 B1",3,custom_claim_construction,link more than one of said identification numbers,,,0,0.0,0,0
+194,,cuervo,"US 6,405,182 B1",4,custom_claim_construction,affect the line of credit of the users upon the occurrence of a second number of predetermined conditions,,,0,0.0,0,0
+195,,cuervo,"US 6,405,182 B1",5,custom_claim_construction,the passage of time with unused balances,,,0,0.0,0,0
+196,,cuervo,"US 6,405,182 B1",6,custom_claim_construction,send and receive funds through the use of linked debit cards,,,0,0.0,0,0
+197,,cuervo,"US 6,405,182 B1",7,custom_claim_construction,calculated by an issuer in one or more preselected foreign currencies,,,0,0.0,0,0
+198,,cuervo,"US 6,405,182 B1",8,custom_claim_construction,a predetermined number of incentives are added to said line of credit,,,0,0.0,0,0
+199,,stone,"US 6,446,045 B1",1,custom_claim_construction,means for applying corresponding guidelines of the media venues,,,0,0.0,0,0
+200,,stone,"US 6,446,045 B1",4,custom_claim_construction,means for creating structured presentations from the sellers information,,,0,0.0,0,0
+201,,stone,"US 6,446,045 B1",6,custom_claim_construction,means for said media venues to input said guidelines and information,,,0,0.0,0,0
+202,,stone,"US 6,446,045 B1",14,custom_claim_construction,means with instructions for a buyer to select and purchase offers of sellers,,,0,0.0,0,0
+203,,stone,"US 6,446,045 B1",17,custom_claim_construction,"corresponding editorial, design and publication standards",,,0,0.0,0,0
+204,,stone,"US 6,446,045 B1",18,custom_claim_construction,corresponding pricing and media inventory availability,,,0,0.0,0,0
+205,,stone,"US 6,446,045 B1",22,custom_claim_construction,means for publishing open-access presentations electronically,,,0,0.0,0,0
+206,84,johnson,"US 6,505,172 B1",1,custom_claim_construction,means for entering product information that at least partially describes at least one desired item,means for entering product information,entering;information;mean;product,4,1.0,1,1
+207,,johnson,"US 6,505,172 B1",3,custom_claim_construction,means for generating a hit list of such vendor segments,,,0,0.0,0,0
+208,,johnson,"US 6,505,172 B1",4,custom_claim_construction,means for entering product information fully describes at least one desired item,,,0,0.0,0,0
+209,,johnson,"US 6,505,172 B1",5,custom_claim_construction,means for determining the applicable price of a selected matching item,,,0,0.0,0,0
+210,,johnson,"US 6,505,172 B1",6,custom_claim_construction,means for determining whether a selected matching item is available in inventory,,,0,0.0,0,0
+211,,mccollum,"US 6,594,691 B1",1,custom_claim_construction,adding function to a Web page,,,0,0.0,0,0
+212,,mccollum,"US 6,594,691 B1",1,custom_claim_construction,first information characterizing said Web browser,,,0,0.0,0,0
+213,,mccollum,"US 6,594,691 B1",1,custom_claim_construction,second information characterizing said processor platform,,,0,0.0,0,0
+214,127,mccollum,"US 6,594,691 B1",1,custom_claim_construction,service response related to said Web page,service response,response;service,2,1.0,1,1
+215,,mccollum,"US 6,594,691 B1",1,custom_claim_construction,responsive to said first and second information,,,0,0.0,0,0
+216,,mccollum,"US 6,594,691 B1",1,custom_claim_construction,tracking index,,,0,0.0,0,0
+217,,mccollum,"US 6,594,691 B1",1,custom_claim_construction,conditional service characterized by said visitor specified parameters,,,0,0.0,0,0
+218,,mccollum,"US 6,594,691 B1",15,custom_claim_construction,a metaphor,,,0,0.0,0,0
+219,,mccollum,"US 6,594,691 B1",27,custom_claim_construction,parameter set defining said metaphor,,,0,0.0,0,0
+220,,mccollum,"US 6,594,691 B1",30,custom_claim_construction,visitor specified parameters,,,0,0.0,0,0
+221,,strahilevitz,"US 6,602,502 B1",1,custom_claim_construction,species-removing device,,,0,0.0,0,0
+222,,strahilevitz,"US 6,602,502 B1",1,custom_claim_construction,binding means for binding said species substantially specifically,,,0,0.0,0,0
+223,,strahilevitz,"US 6,602,502 B1",1,custom_claim_construction,exposure means in said device for exposing said species to said binding means,,,0,0.0,0,0
+224,,strahilevitz,"US 6,602,502 B1",1,custom_claim_construction,closed regenerative means,,,0,0.0,0,0
+225,,strahilevitz,"US 6,602,502 B1",1,custom_claim_construction,automatically operating said valving,,,0,0.0,0,0
+226,,strahilevitz,"US 6,602,502 B1",3,custom_claim_construction,binding means binds immunologically with the species,,,0,0.0,0,0
+227,,strahilevitz,"US 6,602,502 B1",4,custom_claim_construction,regenerative means comprises a buffer,,,0,0.0,0,0
+228,,strahilevitz,"US 6,602,502 B1",5,custom_claim_construction,first buffer,,,0,0.0,0,0
+229,,strahilevitz,"US 6,602,502 B1",6,custom_claim_construction,operation of said valving to separate said species from said binding means,,,0,0.0,0,0
+230,,strahilevitz,"US 6,602,502 B1",10,custom_claim_construction,species is selected from the group consisting of haptens and antigens,,,0,0.0,0,0
+231,,strahilevitz,"US 6,602,502 B1",11,custom_claim_construction,binding means is a complete antibody,,,0,0.0,0,0
+232,,strahilevitz,"US 6,602,502 B1",23,custom_claim_construction,species-removing device,,,0,0.0,0,0
+233,,strahilevitz,"US 6,602,502 B1",25,custom_claim_construction,immunological binding means in operative communication,,,0,0.0,0,0
+234,,strahilevitz,"US 6,602,502 B1",27,custom_claim_construction,exposure means comprises a semi-permeable membrane,,,0,0.0,0,0
+235,,strahilevitz,"US 6,602,502 B1",28,custom_claim_construction,first chamber in said passage,,,0,0.0,0,0
+236,,strahilevitz,"US 6,602,502 B1",32,custom_claim_construction,reagent is a buffer,,,0,0.0,0,0
+237,,strahilevitz,"US 6,602,502 B1",44,custom_claim_construction,closed regenerative means for separating said species from said binding means,,,0,0.0,0,0
+238,,strahilevitz,"US 6,602,502 B1",46,custom_claim_construction,binding means binds the species immunologically,,,0,0.0,0,0
+239,,strahilevitz,"US 6,602,502 B1",48,custom_claim_construction,closed regeneration device for separating a molecule bound substantially specifically,,,0,0.0,0,0
+240,,jorgensen,"US 6,640,248 B1",1,custom_claim_construction,packet centric manner that is not circuit-centric,,,0,0.0,0,0
+241,,jorgensen,"US 6,640,248 B1",3,custom_claim_construction,input from at least one of: a packet header; and a software application communication,,,0,0.0,0,0
+242,,jorgensen,"US 6,640,248 B1",5,custom_claim_construction,at least one of wide area network (WAN) wireless bandwidth and local area network (LAN) wireless bandwidth,,,0,0.0,0,0
+243,,jorgensen,"US 6,640,248 B1",8,custom_claim_construction,resource requirements of at least one of a source application and a destination application,,,0,0.0,0,0
+244,,jorgensen,"US 6,640,248 B1",12,custom_claim_construction,input from at least one of: packet header; and a software application communication,,,0,0.0,0,0
+245,,jorgensen,"US 6,640,248 B1",14,custom_claim_construction,a priority class of said IP flow,,,0,0.0,0,0
+246,,jorgensen,"US 6,640,248 B1",16,custom_claim_construction,a direct conduit of an application layer from a source application,,,0,0.0,0,0
+247,,jorgensen,"US 6,640,248 B1",20,custom_claim_construction,"analysis of at least one of: packet contents, packet header contents, packet payload contents, port numbers",,,0,0.0,0,0
+248,,jorgensen,"US 6,640,248 B1",21,custom_claim_construction,allocating means for allocating resources to said IP flow,,,0,0.0,0,0
+249,136,multer,"US 6,671,757 B1",1,custom_claim_construction,difference information in a difference transaction,difference information,difference;information,2,1.0,1,1
+250,,multer,"US 6,671,757 B1",6,custom_claim_construction,second difference information,,,0,0.0,0,0
+251,,multer,"US 6,671,757 B1",14,custom_claim_construction,changes to a previous state of the data,,,0,0.0,0,0
+252,,multer,"US 6,671,757 B1",15,custom_claim_construction,difference information is provided for each of said formats in a universal format,,,0,0.0,0,0
+253,,multer,"US 6,671,757 B1",16,custom_claim_construction,first differencing code,,,0,0.0,0,0
+254,,multer,"US 6,671,757 B1",20,custom_claim_construction,first change transactions are transmitted to the data store,,,0,0.0,0,0
+255,,multer,"US 6,671,757 B1",21,custom_claim_construction,first differencing code receives second change transactions,,,0,0.0,0,0
+256,,multer,"US 6,671,757 B1",23,custom_claim_construction,management server authorizes access of difference information,,,0,0.0,0,0
+257,,multer,"US 6,671,757 B1",25,custom_claim_construction,differencing code comprises: an application object,,,0,0.0,0,0
+258,,multer,"US 6,671,757 B1",31,custom_claim_construction,changes to said data in an application independent format,,,0,0.0,0,0
+259,,frech,"US 6,782,313 B1",1,custom_claim_construction,latest and most current version,,,0,0.0,0,0
+260,,frech,"US 6,782,313 B1",1,custom_claim_construction,central date base,,,0,0.0,0,0
+261,,frech,"US 6,782,313 B1",3,custom_claim_construction,"if necessary, newly loaded or reprogrammed",,,0,0.0,0,0
+262,,frech,"US 6,782,313 B1",4,custom_claim_construction,"if necessary, necessary programming",,,0,0.0,0,0
+263,,frech,"US 6,782,313 B1",5,custom_claim_construction,the respective latest versions of necessary programs,,,0,0.0,0,0
+264,,frech,"US 6,782,313 B1",6,custom_claim_construction,"dedicated line, or wirelessly via mobile telecommunication",,,0,0.0,0,0
+265,,frech,"US 6,782,313 B1",7,custom_claim_construction,"if necessary, to reprogram a corresponding program",,,0,0.0,0,0
+266,,bohler,"US 6,799,864 B2",1,custom_claim_construction,thermally conductive elongated core,,,0,0.0,0,0
+267,,bohler,"US 6,799,864 B2",4,custom_claim_construction,said fins thermally conductively communicating,,,0,0.0,0,0
+268,,bohler,"US 6,799,864 B2",8,custom_claim_construction,thermal resistivity of less than 40 degrees Centigrade per watt,,,0,0.0,0,0
+269,,bohler,"US 6,799,864 B2",10,custom_claim_construction,selectively produces white light,,,0,0.0,0,0
+270,,bohler,"US 6,799,864 B2",12,custom_claim_construction,selectively produces desaturated colors,,,0,0.0,0,0
+271,,bohler,"US 6,799,864 B2",13,custom_claim_construction,selectively produces at least 50 lumens of light,,,0,0.0,0,0
+272,,bohler,"US 6,799,864 B2",17,custom_claim_construction,lateral area substantially coextensive,,,0,0.0,0,0
+273,,bohler,"US 6,799,864 B2",20,custom_claim_construction,produced by the LEDs emitting a narrow wavelength light,,,0,0.0,0,0
+274,,hunt,"US 6,868,079 B1",3,custom_claim_construction,between lower and upper thresholds,,,0,0.0,0,0
+275,,hunt,"US 6,868,079 B1",4,custom_claim_construction,modifies the power of the re-transmitted requests,,,0,0.0,0,0
+276,,hunt,"US 6,868,079 B1",5,custom_claim_construction,increases the power of the re-transmitted requests,,,0,0.0,0,0
+277,,hunt,"US 6,868,079 B1",20,custom_claim_construction,exceeds a threshold value,,,0,0.0,0,0
+278,,hunt,"US 6,868,079 B1",22,custom_claim_construction,exceeds a threshold value,,,0,0.0,0,0
+279,,kirsner,"US 6,887,832 B2",3,custom_claim_construction,wherein said drilling fluid is visco-elastic,,,0,0.0,0,0
+280,,kirsner,"US 6,887,832 B2",5,custom_claim_construction,wherein said drilling is in deep water and the ECDs are less than about 0.5,,,0,0.0,0,0
+281,,kirsner,"US 6,887,832 B2",11,custom_claim_construction,wherein said invert emulsion has a continuous base comprised of at least one component selected from at least one of the following groups,,,0,0.0,0,0
+282,,kirsner,"US 6,887,832 B2",17,custom_claim_construction,wherein said thinner reduces the viscosity of said drilling fluid at lower temperatures to a greater extent than it reduces the viscosity of said drilling fluid at higher temperatures,,,0,0.0,0,0
+283,,kirsner,"US 6,887,832 B2",19,custom_claim_construction,wherein said drilling fluid is visco-elastic,,,0,0.0,0,0
+284,,kirsner,"US 6,887,832 B2",20,custom_claim_construction,wherein the equivalent circulating density of said drilling fluid approximates the surface density of said drilling fluid,,,0,0.0,0,0
+285,,kirsner,"US 6,887,832 B2",21,custom_claim_construction,wherein the ECDs are less than about 0.5,,,0,0.0,0,0
+286,,kirsner,"US 6,887,832 B2",22,custom_claim_construction,wherein said drilling is in deep water,,,0,0.0,0,0
+287,,kirsner,"US 6,887,832 B2",23,custom_claim_construction,wherein said drilling fluid is tolerant to contaminants,,,0,0.0,0,0
+288,,kirsner,"US 6,887,832 B2",24,custom_claim_construction,wherein said fluid does not exhibit sag when at rest,,,0,0.0,0,0
+289,,kirsner,"US 6,887,832 B2",25,custom_claim_construction,wherein said drilling fluid is substantially free of organophilic clay,,,0,0.0,0,0
+290,,kirsner,"US 6,887,832 B2",26,custom_claim_construction,wherein said drilling is conducted without significant loss of drilling fluid,,,0,0.0,0,0
+291,,kirsner,"US 6,887,832 B2",28,custom_claim_construction,wherein said drilling fluid demonstrates lower differences in surface and downhole equivalent circulating densities at faster drilling rates,,,0,0.0,0,0
+292,,kirsner,"US 6,887,832 B2",29,custom_claim_construction,wherein said drilling is at different rates and said drilling fluid maintains a low difference in surface and downhole equivalent circulating densities over said different drilling rates,,,0,0.0,0,0
+293,,kirsner,"US 6,887,832 B2",47,custom_claim_construction,wherein said drilling fluid forms a structure that is capable of suspending drill cuttings at rest and that is instantaneously disruptible by movement,,,0,0.0,0,0
+294,,kirsner,"US 6,887,832 B2",127,custom_claim_construction,wherein said fluid forms a fragile gel at rest,,,0,0.0,0,0
+295,,kirsner,"US 6,887,832 B2",133,custom_claim_construction,"wherein said drilling fluid has at least one property selected from the group consisting of fragile gel behavior, no appreciable pressure spike upon resumed drilling, low difference in surface and downhole equivalent circulating densities, no significant sag, and generally flat rheology between higher and lower temperatures",,,0,0.0,0,0
+296,,brifcani,"US 6,935,826 B2",1,custom_claim_construction,inclined to an axis perpendicular to the exterior of the central panel at an angle of between 30Â° and 60Â°,,,0,0.0,0,0
+297,,brifcani,"US 6,935,826 B2",3,custom_claim_construction,cross-sectional radius of less than 0.75 mm,,,0,0.0,0,0
+298,,brifcani,"US 6,935,826 B2",4,custom_claim_construction,approximately semi-circular in cross section,,,0,0.0,0,0
+299,,brifcani,"US 6,935,826 B2",5,custom_claim_construction,inclined to said axis at an angle between â15Â° and +15Â°,,,0,0.0,0,0
+300,,brifcani,"US 6,935,826 B2",6,custom_claim_construction,spaced apart from a lower portion of the inner wall by less than 1.5 mm,,,0,0.0,0,0
+301,,brifcani,"US 6,935,826 B2",9,custom_claim_construction,inclined to said axis at an angle between 40Â° and 45Â°,,,0,0.0,0,0
+302,,brifcani,"US 6,935,826 B2",10,custom_claim_construction,ratio of the diameter of the central panel to the diameter of the peripheral cover hook is 80% or less,,,0,0.0,0,0
+303,22,brifcani,"US 6,935,826 B2",14,custom_claim_construction,a line extending between said first and second points being inclined to an axis perpendicular to said central panel at an angle of between 30Â° and 60Â°,second point,point;second,2,1.0,1,1
+304,1,alcorn,"US 6,988,138 B1",1,custom_claim_construction,predefined characteristics indicative of multiple predetermined roles,capable of having predefined characteristics indicative of multiple predetermined roles in the system,characteristic;indicative;multiple;predefined;predetermined;role,6,1.0,1,1
+305,,alcorn,"US 6,988,138 B1",1,custom_claim_construction,means for determining whether access to a data file associated with the course is authorized,,,0,0.0,0,0
+306,,alcorn,"US 6,988,138 B1",1,custom_claim_construction,means for allowing access to and control of the data file associated with the course if authorization is granted based on the access level of the user of the system,,,0,0.0,0,0
+307,,alcorn,"US 6,988,138 B1",3,custom_claim_construction,access level to enable the creation and editing of a plurality of files,,,0,0.0,0,0
+308,,alcorn,"US 6,988,138 B1",12,custom_claim_construction,access level to enable reading of a plurality of files,,,0,0.0,0,0
+309,,alcorn,"US 6,988,138 B1",13,custom_claim_construction,access level to enable modification of a subset of the plurality of files,,,0,0.0,0,0
+310,,alcorn,"US 6,988,138 B1",14,custom_claim_construction,access level to enable creation of a student file associated with a file for which the student user is able to read,,,0,0.0,0,0
+311,,alcorn,"US 6,988,138 B1",15,custom_claim_construction,file that the student is able to read is an assessment file,,,0,0.0,0,0
+312,,alcorn,"US 6,988,138 B1",16,custom_claim_construction,assessment file comprises a plurality of examination questions,,,0,0.0,0,0
+313,,alcorn,"US 6,988,138 B1",18,custom_claim_construction,examination questions are created by the instructor user substantially at the time of the creation of the assessment file,,,0,0.0,0,0
+314,,alcorn,"US 6,988,138 B1",19,custom_claim_construction,student file is reviewed by the instructor user and assigned a grade,,,0,0.0,0,0
+315,,alcorn,"US 6,988,138 B1",21,custom_claim_construction,collates a plurality of grades obtained from reviewing a plurality of student files,,,0,0.0,0,0
+316,,alcorn,"US 6,988,138 B1",22,custom_claim_construction,file that the student is able to read is an assignment file,,,0,0.0,0,0
+317,,alcorn,"US 6,988,138 B1",23,custom_claim_construction,dropbox file comprises a plurality of files transferred to the server computer,,,0,0.0,0,0
+318,,alcorn,"US 6,988,138 B1",24,custom_claim_construction,instructor user is provided with access to the files in the dropbox file,,,0,0.0,0,0
+319,,alcorn,"US 6,988,138 B1",25,custom_claim_construction,user is required to enter a login sequence into a user computer,,,0,0.0,0,0
+320,,alcorn,"US 6,988,138 B1",26,custom_claim_construction,user is provided with access to all courses with which the user is associated,,,0,0.0,0,0
+321,,alcorn,"US 6,988,138 B1",28,custom_claim_construction,web page comprising a plurality of content hyperlinks to various content areas associated with the course,,,0,0.0,0,0
+322,,alcorn,"US 6,988,138 B1",36,custom_claim_construction,providing a predetermined level of access and control over the network to the course files,,,0,0.0,0,0
+323,,alcorn,"US 6,988,138 B1",40,custom_claim_construction,assigning a grade to the student file as a function of the determination of compliance with the course assignment,,,0,0.0,0,0
+324,,alcorn,"US 6,988,138 B1",45,custom_claim_construction,providing an asynchronous communication tool accessible to student users,,,0,0.0,0,0
+325,,alcorn,"US 6,988,138 B1",46,custom_claim_construction,providing a synchronous communication tool accessible to student users,,,0,0.0,0,0
+326,,beyer,"US 7,031,728 B2",1,custom_claim_construction,providing for the selective polling,,,0,0.0,0,0
+327,,beyer,"US 7,031,728 B2",1,custom_claim_construction,entities of interest,,,0,0.0,0,0
+328,,beyer,"US 7,031,728 B2",1,custom_claim_construction,geographical referenced database,,,0,0.0,0,0
+329,,beyer,"US 7,031,728 B2",1,custom_claim_construction,rapid voice call initiation,,,0,0.0,0,0
+330,,beyer,"US 7,031,728 B2",1,custom_claim_construction,"rapid transmission of free, operator selected text messages",,,0,0.0,0,0
+331,,beyer,"US 7,031,728 B2",1,custom_claim_construction,remote control from one cellular phone/PDA/GPS system,,,0,0.0,0,0
+332,,beyer,"US 7,031,728 B2",3,custom_claim_construction,remotely activatable software program,,,0,0.0,0,0
+333,,beyer,"US 7,031,728 B2",4,custom_claim_construction,symbol generator in said CPU,,,0,0.0,0,0
+334,,beyer,"US 7,031,728 B2",4,custom_claim_construction,geographical information,,,0,0.0,0,0
+335,,beyer,"US 7,031,728 B2",6,custom_claim_construction,conference call initiating software,,,0,0.0,0,0
+336,,beyer,"US 7,031,728 B2",12,custom_claim_construction,large number of participants,,,0,0.0,0,0
+337,,beyer,"US 7,031,728 B2",17,custom_claim_construction,pre-establish phone conferencing nets,,,0,0.0,0,0
+338,,beyer,"US 7,031,728 B2",18,custom_claim_construction,matrix of layered software drawn switches,,,0,0.0,0,0
+339,,beyer,"US 7,031,728 B2",19,custom_claim_construction,emergency call initiating software,,,0,0.0,0,0
+340,,laor,"US 7,095,917 B2",1,custom_claim_construction,at least one first beam directing device,,,0,0.0,0,0
+341,,laor,"US 7,095,917 B2",1,custom_claim_construction,at least one second beam directing device,,,0,0.0,0,0
+342,,laor,"US 7,095,917 B2",1,custom_claim_construction,current orientation of the controlled beam directing device,,,0,0.0,0,0
+343,,laor,"US 7,095,917 B2",1,custom_claim_construction,current location of the optical beam,,,0,0.0,0,0
+344,,laor,"US 7,095,917 B2",13,custom_claim_construction,adjustable to direct an optical beam along a path coincident with the longitudinal axis,,,0,0.0,0,0
+345,,laor,"US 7,095,917 B2",25,custom_claim_construction,said first area of free space is a three dimensional space,,,0,0.0,0,0
+346,,laor,"US 7,095,917 B2",26,custom_claim_construction,said second area of free space is a three dimensional space,,,0,0.0,0,0
+347,,laor,"US 7,095,917 B2",27,custom_claim_construction,"separated by an area of free space, said free space being a three dimensional space",,,0,0.0,0,0
+348,,laor,"US 7,095,917 B2",52,custom_claim_construction,"separated from at least one source by an area of free space, said area of free space being a three dimensional space",,,0,0.0,0,0
+349,,laor,"US 7,095,917 B2",53,custom_claim_construction,"separated by an area of free space, said area of free space being a three dimensional space",,,0,0.0,0,0
+350,,fecteau,"US 7,213,669 B2",1,custom_claim_construction,angle Îµ of less than 45Â° from vertical,,,0,0.0,0,0
+351,,fecteau,"US 7,213,669 B2",3,custom_claim_construction,angle Îµ is between 25Â° and 40Â° from vertical,,,0,0.0,0,0
+352,,fecteau,"US 7,213,669 B2",4,custom_claim_construction,angle Îµ is between 30Â° and 35Â° from vertical,,,0,0.0,0,0
+353,,fecteau,"US 7,213,669 B2",5,custom_claim_construction,angle Îµ is 33Â° from vertical,,,0,0.0,0,0
+354,,fecteau,"US 7,213,669 B2",6,custom_claim_construction,first seat position is disposed between 550 mm and 580 mm behind the forward-most drive track axle,,,0,0.0,0,0
+355,,fecteau,"US 7,213,669 B2",9,custom_claim_construction,second seat position is disposed behind the first seat position by between 325 mm and 355 mm,,,0,0.0,0,0
+356,,fecteau,"US 7,213,669 B2",12,custom_claim_construction,second seat position is disposed behind the first seat position by between 275 mm and 305 mm,,,0,0.0,0,0
+357,,fecteau,"US 7,213,669 B2",15,custom_claim_construction,third seat position is disposed behind the second seat position by between 285 mm and 370 mm,,,0,0.0,0,0
+358,,fecteau,"US 7,213,669 B2",36,custom_claim_construction,steering position is disposed forward of the forward-most drive track axle by between 40 mm and 90 mm,,,0,0.0,0,0
+359,,fecteau,"US 7,213,669 B2",40,custom_claim_construction,horizontal distance between the forward-most drive track axle and the first seat position is between 550 mm and 580 mm,,,0,0.0,0,0
+360,,fecteau,"US 7,213,669 B2",43,custom_claim_construction,third seat position is disposed behind the second seat position by between 285 mm and 370 mm,,,0,0.0,0,0
+361,,fecteau,"US 7,213,669 B2",58,custom_claim_construction,back end of the seat extends behind the rearward-most portion of the frame by between 205 mm and 255 mm,,,0,0.0,0,0
+362,,fecteau,"US 7,213,669 B2",62,custom_claim_construction,back end of the seat extends behind the rearward-most portion of the frame by between 35 mm and 85 mm,,,0,0.0,0,0
+363,,fecteau,"US 7,213,669 B2",66,custom_claim_construction,back end of the seat extends behind the rearward-most portion of the frame by between 265 mm and 315 mm,,,0,0.0,0,0
+364,,fecteau,"US 7,213,669 B2",70,custom_claim_construction,support member attached to the frame that extends upwardly and rearwardly,,,0,0.0,0,0
+365,,fecteau,"US 7,213,669 B2",72,custom_claim_construction,seat position is disposed behind a rearward-most portion of the frame,,,0,0.0,0,0
+366,,fecteau,"US 7,213,669 B2",106,custom_claim_construction,frame is between about 1493 mm and 1913 mm long,,,0,0.0,0,0
+367,28,chipchase,"US 7,304,563 B2",1,custom_claim_construction,configured to issue an alert,alerting unit configured to issue an alert,alert;configur;issue,3,1.0,1,1
+368,,chipchase,"US 7,304,563 B2",1,custom_claim_construction,predetermined time offset,,,0,0.0,0,0
+369,,chipchase,"US 7,304,563 B2",1,custom_claim_construction,locally signal to a user,,,0,0.0,0,0
+370,32,chipchase,"US 7,304,563 B2",1,custom_claim_construction,indication of whether the alerting unit is configured,unit,unit,1,1.0,1,1
+371,,chipchase,"US 7,304,563 B2",3,custom_claim_construction,connection to another communication terminal is a phone call,,,0,0.0,0,0
+372,,chipchase,"US 7,304,563 B2",4,custom_claim_construction,configured to perform wireless communication,,,0,0.0,0,0
+373,,chipchase,"US 7,304,563 B2",10,custom_claim_construction,message generation unit for generating an audible message,,,0,0.0,0,0
+374,29,chipchase,"US 7,304,563 B2",16,custom_claim_construction,means for issuing an alert,issuing means for issuing an alert,alert;issuing;mean,3,1.0,1,1
+375,,chipchase,"US 7,304,563 B2",18,custom_claim_construction,means for maintaining an indication of the current time,,,0,0.0,0,0
+376,,risan,"US 7,316,033 B2",1,custom_claim_construction,selectively restricting output of said media content,,,0,0.0,0,0
+377,,risan,"US 7,316,033 B2",3,custom_claim_construction,when said recording violates usage restriction applicable to said media content,,,0,0.0,0,0
+378,,risan,"US 7,316,033 B2",4,custom_claim_construction,when said recording complies with usage restrictions applicable to said media content,,,0,0.0,0,0
+379,,risan,"US 7,316,033 B2",5,custom_claim_construction,restricting said client system to have said custom media device implemented as a default media device,,,0,0.0,0,0
+380,,risan,"US 7,316,033 B2",9,custom_claim_construction,altering said compliance mechanism in response to a change in said usage restriction,,,0,0.0,0,0
+381,,risan,"US 7,316,033 B2",10,custom_claim_construction,"from the group consisting of: a network, an electronic media device, a media storage device, a media storage device inserted in a media device player, a media player application, and a media recorder application",,,0,0.0,0,0
+382,,risan,"US 7,316,033 B2",21,custom_claim_construction,means for activating a compliance mechanism to control a data output path of a client system,,,0,0.0,0,0
+383,,risan,"US 7,316,033 B2",23,custom_claim_construction,means for allowing said media content to be recorded when said recording complies with usage restrictions applicable to said media content,,,0,0.0,0,0
+384,,risan,"US 7,316,033 B2",24,custom_claim_construction,means for preventing recording of said media content when said recording violates usage restriction applicable to said media content,,,0,0.0,0,0
+385,,risan,"US 7,316,033 B2",29,custom_claim_construction,altering said compliance mechanism is response to changes in said usage restriction,,,0,0.0,0,0
+386,,berkheimer,"US 7,447,713 B1",1,custom_claim_construction,predetermined variance,,,0,0.0,0,0
+387,,berkheimer,"US 7,447,713 B1",5,custom_claim_construction,without substantial redundancy,,,0,0.0,0,0
+388,,berkheimer,"US 7,447,713 B1",7,custom_claim_construction,predetermined output file formal,,,0,0.0,0,0
+389,7,berkheimer,"US 7,447,713 B1",10,custom_claim_construction,minimal redundancy,archive exhibits minimal redundancy,minimal;redundancy,2,1.0,1,1
+390,,berkheimer,"US 7,447,713 B1",23,custom_claim_construction,common structures,,,0,0.0,0,0
+391,,berkheimer,"US 7,447,713 B1",28,custom_claim_construction,substantially non-redundant,,,0,0.0,0,0
+392,,berkheimer,"US 7,447,713 B1",30,custom_claim_construction,substantially simultaneously,,,0,0.0,0,0
+393,165,schultz,"US 7,487,544 B2",1,custom_claim_construction,classification rule set derived from byte sequence features,byte sequence feature,byte;feature;sequence,3,1.0,1,1
+394,,schultz,"US 7,487,544 B2",3,custom_claim_construction,extracting static properties of said executable attachment,,,0,0.0,0,0
+395,,schultz,"US 7,487,544 B2",5,custom_claim_construction,determining a probability that said executable attachment is a member of each class,,,0,0.0,0,0
+396,,schultz,"US 7,487,544 B2",7,custom_claim_construction,"probability that said executable attachment is a member of each class in a set of classes consisting of malicious, benign, and borderline",,,0,0.0,0,0
+397,,schultz,"US 7,487,544 B2",14,custom_claim_construction,if a difference between said probability that said executable attachment is benign and said probability that said executable attachment is malicious is within a predetermined threshold,,,0,0.0,0,0
+398,,schultz,"US 7,487,544 B2",18,custom_claim_construction,determining the probability that the executable program is within each said predetermined class,,,0,0.0,0,0
+399,,schultz,"US 7,487,544 B2",26,custom_claim_construction,classifying said executable program as borderline if a difference between said probability that said executable program is benign and said probability that said executable program is malicious is within a predetermined threshold,,,0,0.0,0,0
+400,,schultz,"US 7,487,544 B2",38,custom_claim_construction,"predict the classification of said executable attachment as one class of a set of classes consisting of malicious, benign, and borderline",,,0,0.0,0,0
+401,,schultz,"US 7,487,544 B2",45,custom_claim_construction,classify said executable attachment as borderline if a difference between said probability that said executable attachment is benign and said probability that said executable attachment is malicious is within a predetermined threshold,,,0,0.0,0,0
+402,,velez-rivera,"US 7,525,955 B2",1,custom_claim_construction,contextual information,,,0,0.0,0,0
+403,,velez-rivera,"US 7,525,955 B2",1,custom_claim_construction,variety of offers,,,0,0.0,0,0
+404,,velez-rivera,"US 7,525,955 B2",1,custom_claim_construction,without the need to generate a voice call,,,0,0.0,0,0
+405,,velez-rivera,"US 7,525,955 B2",8,custom_claim_construction,different level of advertising exposure,,,0,0.0,0,0
+406,,velez-rivera,"US 7,525,955 B2",9,custom_claim_construction,different amount of contextual information,,,0,0.0,0,0
+407,,velez-rivera,"US 7,525,955 B2",4,custom_claim_construction,type of service establishment,,,0,0.0,0,0
+408,,velez-rivera,"US 7,525,955 B2",12,custom_claim_construction,logging actions of said user,,,0,0.0,0,0
+409,,velez-rivera,"US 7,525,955 B2",25,custom_claim_construction,initiating a telephone call,,,0,0.0,0,0
+410,,onyon,"US 7,587,446 B1",1,custom_claim_construction,personal information space,,,0,0.0,0,0
+411,149,onyon,"US 7,587,446 B1",1,custom_claim_construction,difference information,difference information,difference;information,2,1.0,1,1
+412,,onyon,"US 7,587,446 B1",1,custom_claim_construction,sync request,,,0,0.0,0,0
+413,150,onyon,"US 7,587,446 B1",1,custom_claim_construction,digital media file,digital media file,digital;file;media,3,1.0,1,1
+414,,onyon,"US 7,587,446 B1",1,custom_claim_construction,in response to an input from the user,,,0,0.0,0,0
+415,,onyon,"US 7,587,446 B1",12,custom_claim_construction,personal information store,,,0,0.0,0,0
+416,,onyon,"US 7,587,446 B1",12,custom_claim_construction,provided on a server,,,0,0.0,0,0
+417,,onyon,"US 7,587,446 B1",14,custom_claim_construction,coupled to the Internet,,,0,0.0,0,0
+418,,garavani,"US 7,723,390 B2",1,custom_claim_construction,a range between 0.001 and 1% by weight,,,0,0.0,0,0
+419,,garavani,"US 7,723,390 B2",7,custom_claim_construction,having an enteric coating enabling the release,,,0,0.0,0,0
+420,,garavani,"US 7,723,390 B2",8,custom_claim_construction,having an outer coating which simplifies ingestion,,,0,0.0,0,0
+421,,garavani,"US 7,723,390 B2",9,custom_claim_construction,includes a plasticizer to control its hardness,,,0,0.0,0,0
+422,184,sullivan,"US 7,933,951 B2",1,custom_claim_construction,one or more pre-defined bit strings or character sets,one or more IP Addresses,more;one,2,0.5,0,1
+423,,sullivan,"US 7,933,951 B2",1,custom_claim_construction,higher level protocol can be inferred,,,0,0.0,0,0
+424,182,sullivan,"US 7,933,951 B2",1,custom_claim_construction,a different IP Address should not be supplied,a different IP Address,addres;different;ip,3,1.0,1,1
+425,,sullivan,"US 7,933,951 B2",1,custom_claim_construction,updated one or more times after creation of the list,,,0,0.0,0,0
+426,,sullivan,"US 7,933,951 B2",1,custom_claim_construction,size of a DNS query,,,0,0.0,0,0
+427,,sullivan,"US 7,933,951 B2",1,custom_claim_construction,frequency of a single hostname or domain name,,,0,0.0,0,0
+428,,sullivan,"US 7,933,951 B2",1,custom_claim_construction,the information from the computer at a point of origin is a DNS query,,,0,0.0,0,0
+429,187,sullivan,"US 7,933,951 B2",1,custom_claim_construction,the higher level protocol can be inferred from the IP Address,said different IP Address,addres;ip,2,0.5,0,1
+430,,sullivan,"US 7,933,951 B2",1,custom_claim_construction,the system is operated to optimize it for various parameters,,,0,0.0,0,0
+431,,sullivan,"US 7,933,951 B2",1,custom_claim_construction,the system is operated to build an effective set of rules for redirection of Internet traffic,,,0,0.0,0,0
+432,,kwak,"US 8,523,235 B2",1,custom_claim_construction,configured to verify authenticity or abnormality,,,0,0.0,0,0
+433,,kwak,"US 8,523,235 B2",1,custom_claim_construction,tripartite detection of overlapping,,,0,0.0,0,0
+434,,kwak,"US 8,523,235 B2",1,custom_claim_construction,configured to route the at least one cheque,,,0,0.0,0,0
+435,,kwak,"US 8,523,235 B2",1,custom_claim_construction,configured to hold the at least one authentic cheque,,,0,0.0,0,0
+436,,kwak,"US 8,523,235 B2",1,custom_claim_construction,based on the verification result,,,0,0.0,0,0
+437,,kwak,"US 8,523,235 B2",3,custom_claim_construction,configured to detect overlapped individual sheets,,,0,0.0,0,0
+438,,kwak,"US 8,523,235 B2",4,custom_claim_construction,configured to detect overlapped individual sheets based on a thickness,,,0,0.0,0,0
+439,,kwak,"US 8,523,235 B2",8,custom_claim_construction,responsive to detecting one or more errors,,,0,0.0,0,0
+440,,kwak,"US 8,523,235 B2",9,custom_claim_construction,configured to temporarily hold an individual sheet,,,0,0.0,0,0
+441,,kwak,"US 8,523,235 B2",10,custom_claim_construction,configured to stack and temporarily hold,,,0,0.0,0,0
+442,119,lear,"US 8,559,426 B2",1,custom_claim_construction,one or more optimal routes,optimal routes,optimal;route,2,1.0,1,1
+443,,lear,"US 8,559,426 B2",1,custom_claim_construction,higher quality of service network link,,,0,0.0,0,0
+444,118,lear,"US 8,559,426 B2",1,custom_claim_construction,less optimal network link,optimal,optimal,1,1.0,1,1
+445,,lear,"US 8,559,426 B2",19,custom_claim_construction,best route,,,0,0.0,0,0
+446,,lear,"US 8,559,426 B2",19,custom_claim_construction,one or more of: at least a portion of a network path,,,0,0.0,0,0
+447,,andersen,"US 9,132,432 B2",1,custom_claim_construction,substantially free of recyclable materials,,,0,0.0,0,0
+448,,andersen,"US 9,132,432 B2",3,custom_claim_construction,substantially sorting selected magnetic fuzz,,,0,0.0,0,0
+449,,andersen,"US 9,132,432 B2",4,custom_claim_construction,substantially magnetic fuzz free materials,,,0,0.0,0,0
+450,,andersen,"US 9,132,432 B2",9,custom_claim_construction,less than about 10%,,,0,0.0,0,0
+451,,andersen,"US 9,132,432 B2",11,custom_claim_construction,dwell time that is greater than a dwell time of a Z-box air classifier system,,,0,0.0,0,0
+452,,andersen,"US 9,132,432 B2",14,custom_claim_construction,non-magnetically sorting separating low susceptance microparticles,,,0,0.0,0,0
+453,,andersen,"US 9,132,432 B2",20,custom_claim_construction,less than about 3 inches,,,0,0.0,0,0
+454,,andersen,"US 9,132,432 B2",21,custom_claim_construction,flowing air in said wind tunnel system at a speed between about 30 mph and about 40 mph,,,0,0.0,0,0
+455,,dennis,"US 9,361,658 B2",1,custom_claim_construction,scope of use,,,0,0.0,0,0
+456,,dennis,"US 9,361,658 B2",1,custom_claim_construction,geographical scope,,,0,0.0,0,0
+457,,dennis,"US 9,361,658 B2",1,custom_claim_construction,distance from the entity,,,0,0.0,0,0
+458,,dennis,"US 9,361,658 B2",1,custom_claim_construction,first information,,,0,0.0,0,0
+459,,dennis,"US 9,361,658 B2",15,custom_claim_construction,at least one criteria,,,0,0.0,0,0
+460,,dennis,"US 9,361,658 B2",15,custom_claim_construction,non-monetary circumstance,,,0,0.0,0,0
+461,,dennis,"US 9,361,658 B2",17,custom_claim_construction,geographic limitations,,,0,0.0,0,0
+462,,dennis,"US 9,361,658 B2",19,custom_claim_construction,distance from the entity,,,0,0.0,0,0
+463,,liberty,"US 9,892,386 B2",1,custom_claim_construction,the funds being deposited by a subscriber,,,0,0.0,0,0
+464,,liberty,"US 9,892,386 B2",1,custom_claim_construction,validating the status of the subscriber's account,,,0,0.0,0,0
+465,,liberty,"US 9,892,386 B2",1,custom_claim_construction,committing the pending transaction,,,0,0.0,0,0
+466,,liberty,"US 9,892,386 B2",1,custom_claim_construction,"ensuring, via the database services, that the subscriber has an active account",,,0,0.0,0,0
+467,,liberty,"US 9,892,386 B2",3,custom_claim_construction,determining that the transaction is valid and in progress,,,0,0.0,0,0
+468,,liberty,"US 9,892,386 B2",5,custom_claim_construction,"the subscriber indicates, via the monetary transaction system application, one or more specified transactions",,,0,0.0,0,0
+469,,liberty,"US 9,892,386 B2",6,custom_claim_construction,"the subscriber indicates, via the monetary transaction system application, one or more specified transactions",,,0,0.0,0,0
+470,12,binzinger,"US RE40,521 E",1,custom_claim_construction,prespecified parameters of the data transmission,means for detecting prespecified parameters of the data transmission between the data storage means and the computer unit,data;parameter;prespecified;transmission,4,1.0,1,1
+471,,binzinger,"US RE40,521 E",1,custom_claim_construction,data being preferably stored in a redundant manner,,,0,0.0,0,0
+472,,binzinger,"US RE40,521 E",4,custom_claim_construction,copy redundantly stored data in the system among each other,,,0,0.0,0,0
+473,,binzinger,"US RE40,521 E",6,custom_claim_construction,divided into cells depending on data transmission parameters,,,0,0.0,0,0
+474,,binzinger,"US RE40,521 E",8,custom_claim_construction,additional data for data access and data management,,,0,0.0,0,0
+475,,binzinger,"US RE40,521 E",10,custom_claim_construction,parameters of data transmission between the individual data storage means and the computer unit are identical,,,0,0.0,0,0
+476,,binzinger,"US RE40,521 E",16,custom_claim_construction,detected prespecified parameters of data transmissions,,,0,0.0,0,0
+477,,binzinger,"US RE40,521 E",26,custom_claim_construction,detected prespecified parameters of data transmissions,,,0,0.0,0,0
+478,14,binzinger,"US RE40,521 E",30,custom_claim_construction,as a function of the determined prespecified parameters of the data transmission,prespecified parameters,parameter;prespecified,2,1.0,1,1
+479,,binzinger,"US RE40,521 E",39,custom_claim_construction,as a function of the data transmission parameters,,,0,0.0,0,0
+480,,binzinger,"US RE40,521 E",45,custom_claim_construction,determination of the prespecified parameters of data transmissions,,,0,0.0,0,0

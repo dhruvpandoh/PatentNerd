@@ -1,0 +1,2 @@
+prompt_type,predictions,matched_predictions,false_positives,ground_truth_terms,ground_truth_retrieved,missed_ground_truth,precision,recall,f1
+custom_claim_construction,481,29,452,194,29,165,0.060291060291060294,0.14948453608247422,0.08592592592592593
