@@ -201,12 +201,15 @@ def clean_text(value) -> str:
 
 def normalize_patent_id(value) -> str:
     value = clean_text(value).lower()
-    value = value.replace("us", "")
+    value = re.sub(r"^us\s*", "", value)
+    value = re.sub(r"^(\d+)\.0$", r"\1", value)
+
+    key = re.sub(r"[^a-z0-9]", "", value)
 
     return re.sub(
-        r"[^a-z0-9]",
-        "",
-        value,
+        r"^((?:re)?\d+)(?:a\d?|b[12]?|e)$",
+        r"\1",
+        key,
     )
 
 
@@ -224,6 +227,44 @@ def normalize_claim(value) -> str:
         else value
     )
 
+def explicit_claim_numbers(value) -> frozenset[str]:
+    """
+    Parse explicitly numbered claims, lists,
+    and inclusive ranges.
+    """
+    text = clean_text(value).lower()
+
+    text = re.sub(
+        r"\s+and dependent claims$",
+        "",
+        text,
+    )
+
+    text = text.replace("，", ",")
+    text = re.sub(r"[–—~]", "-", text)
+    text = re.sub(r"\.0$", "", text)
+
+    if not re.fullmatch(
+        r"\d+(?:\s*-\s*\d+)?"
+        r"(?:\s*,\s*\d+(?:\s*-\s*\d+)?)*",
+        text,
+    ):
+        return frozenset()
+
+    result = set()
+
+    for part in text.split(","):
+        bounds = [int(n) for n in part.split("-")]
+        first, last = bounds[0], bounds[-1]
+
+        if first < 1 or last < first or last - first > 1000:
+            return frozenset()
+
+        result.update(
+            str(n) for n in range(first, last + 1)
+        )
+
+    return frozenset(result)
 
 def normalize_token(token: str) -> str:
     token = token.lower().strip()
@@ -273,97 +314,104 @@ def normalized_phrase(value) -> str:
     return " ".join(normalized)
 
 
-def load_lawsuit(path: Path) -> pd.DataFrame:
-    if path.suffix.lower() == ".csv":
-        df = pd.read_csv(path)
+def load_lawsuit(
+    path: Path,
+    *,
+    deduplicate: bool = True,
+) -> pd.DataFrame:
 
-    else:
+    excel = path.suffix.lower() != ".csv"
+
+    if excel:
         df = pd.read_excel(path)
 
-        rename = {}
-
-        for column in df.columns:
-            name = str(column).strip().lower()
-
-            if name == "patent":
-                rename[column] = "patent"
-
-            elif name in {
-                "patent id",
-                "patent_id",
-            }:
-                rename[column] = "patent_id"
-
-            elif name == "claim":
-                rename[column] = "claim"
-
-            elif name in {
-                "phrase",
-                "phrase within claim",
-                "phrase_within_claim",
-            }:
-                rename[column] = "phrase_within_claim"
+        aliases = {
+            "patent": "patent",
+            "patent id": "patent_id",
+            "patent_id": "patent_id",
+            "patent no.": "patent_id",
+            "patent no": "patent_id",
+            "claim": "claim",
+            "claim no.": "claim",
+            "claim no": "claim",
+            "phrase": "phrase_within_claim",
+            "phrase within claim": "phrase_within_claim",
+            "phrase_within_claim": "phrase_within_claim",
+            "terms in claim construction": "phrase_within_claim",
+        }
 
         df = df.rename(
-            columns=rename
+            columns={
+                column: aliases[str(column).strip().lower()]
+                for column in df.columns
+                if str(column).strip().lower() in aliases
+            }
         )
 
-    required = {
+    else:
+        df = pd.read_csv(path)
+
+    required = [
         "patent",
         "patent_id",
         "claim",
         "phrase_within_claim",
-    }
+    ]
 
-    missing = required - set(df.columns)
+    missing = set(required) - set(df.columns)
 
     if missing:
         raise ValueError(
-            f"Ground truth missing columns: "
-            f"{sorted(missing)}"
+            f"Ground truth missing columns: {sorted(missing)}"
         )
 
-    df = df[
-        [
-            "patent",
-            "patent_id",
-            "claim",
-            "phrase_within_claim",
-        ]
-    ].copy()
+    df = df[required].copy()
 
-    df["patent"] = (
-        df["patent"]
-        .map(clean_text)
-    )
+    # Excel workbooks may group multiple terms under
+    # a single patent name and patent number.
+    if excel:
+        df[["patent", "patent_id"]] = (
+            df[["patent", "patent_id"]]
+            .replace(r"^\s*$", pd.NA, regex=True)
+            .ffill()
+        )
 
-    df["patent_id"] = (
-        df["patent_id"]
-        .map(clean_text)
-    )
+    df["patent"] = df["patent"].map(clean_text)
+
+    df["patent_id"] = df["patent_id"].map(clean_text)
 
     df["patent_id_key"] = (
-        df["patent_id"]
-        .map(normalize_patent_id)
+        df["patent_id"].map(normalize_patent_id)
     )
 
-    df["claim"] = (
-        df["claim"]
-        .map(normalize_claim)
-    )
+    # Preserve multiple claim numbers from Excel.
+    # Retain the previous behavior for normalized CSVs.
+    if excel:
+        df["claim"] = df["claim"].map(clean_text)
+    else:
+        df["claim"] = df["claim"].map(normalize_claim)
 
     df["phrase_within_claim"] = (
-        df["phrase_within_claim"]
-        .map(clean_text)
+        df["phrase_within_claim"].map(clean_text)
     )
 
-    return (
-        df[
-            df["phrase_within_claim"] != ""
-        ]
-        .drop_duplicates()
-        .reset_index(drop=True)
-    )
+    df = df[df["phrase_within_claim"] != ""].copy()
+
+    if excel:
+        invalid_ids = ~df["patent_id_key"].str.fullmatch(
+            r"(?:re)?\d+"
+        )
+
+        if invalid_ids.any():
+            raise ValueError(
+                "Invalid patent IDs: "
+                f"{df.loc[invalid_ids, 'patent_id'].tolist()}"
+            )
+
+    if deduplicate:
+        df = df.drop_duplicates()
+
+    return df.reset_index(drop=True)
 
 
 def looks_synthetic_reason_doc(
@@ -919,6 +967,8 @@ def one_to_one_match(
     matched_pred = set()
     audit = []
 
+    claim_sets = gt["claim"].map(explicit_claim_numbers)
+
     for pred_index, pred_row in (
         pred.iterrows()
     ):
@@ -929,8 +979,9 @@ def one_to_one_match(
             )
             &
             (
-                gt["claim"]
-                == pred_row["claim"]
+                claim_sets.map(
+                    lambda numbers: str(pred_row["claim"]) in numbers
+                )
             )
         ]
 

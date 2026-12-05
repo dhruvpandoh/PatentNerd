@@ -1,0 +1,1 @@
+Identify patent claim terms describing unclear structural relationships between components. Return the exact phrases from the claims.
