@@ -55,6 +55,7 @@ def call_model(client: OpenAI, model: str, request_text: str) -> str:
             {"role": "user", "content": request_text},
         ],
         temperature=0.0,
+        max_completion_tokens=16384,
         response_format={"type": "json_object"},
     )
 
