@@ -176,3 +176,87 @@ Use --model to override the configured model for an experiment.
 
 Use a separate output directory for each repeated experiment
 to preserve previous results.
+
+
+
+## False Negative Analysis
+
+The evaluation framework automatically exports individual
+false-negative cases after each successful experiment.
+
+### Automatic Reports
+
+Single-prompt evaluation produces:
+
+- false_negatives.csv
+
+Multiple-prompt evaluation produces:
+
+- false_negatives_by_prompt.csv
+- combined_false_negatives.csv
+
+Each report includes:
+
+- Patent name and number
+- Associated claim numbers
+- Missed ground-truth phrase
+- Model predictions from relevant claims
+- Number of relevant claim predictions
+- Preliminary diagnostic category
+- Review notes for manual error analysis
+
+The diagnostic categories provide starting points for manual
+investigation rather than definitive explanations of model errors.
+
+### Analyze Previous Experiments
+
+Existing prediction files can be analyzed without making
+additional LLM calls.
+
+From the repository root, define the ground-truth workbook
+and the patent IDs used in the original experiment:
+
+```bash
+GT="evaluation/data/Terms in claim construction.xlsx"
+
+IDS="6014137,5507412,6034652,5181181,6313749,5684863,4875154,5822737,6155840,5938691"
+```
+
+For an existing single-prompt experiment:
+
+```bash
+python evaluation/analyze_false_negatives.py \
+  --predictions evaluation/output_custom_prompt/predictions.csv \
+  --ground-truth "$GT" \
+  --patent-ids "$IDS" \
+  --output-dir evaluation/output_false_negative_analysis
+```
+
+For an existing multiple-prompt experiment:
+
+```bash
+python evaluation/analyze_false_negatives.py \
+  --predictions evaluation/output_prompt_set/predictions_by_prompt.csv \
+  --ground-truth "$GT" \
+  --patent-ids "$IDS" \
+  --output-dir evaluation/output_false_negative_analysis
+```
+
+Replace the prediction path with the actual experiment's
+prediction file. Use the corresponding ground-truth dataset
+and all patent IDs evaluated in that experiment.
+
+The standalone analyzer generates:
+
+- false_negatives_by_prompt.csv
+- combined_false_negatives.csv
+- false_negatives_by_patent.csv
+- error_category_summary.csv
+- metrics.csv
+
+The analyzer uses the existing one-to-one matching methodology
+and does not make additional model calls.
+
+If an experiment has failed model calls, the analyzer rejects
+the incomplete run when its manifest is available. Without a
+manifest, experiment completeness cannot be verified.

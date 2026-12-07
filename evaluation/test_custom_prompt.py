@@ -9,12 +9,15 @@ The script reads the OpenAI settings from the repository-root .env file.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from pathlib import Path
 
 import pandas as pd
 from dotenv import load_dotenv
 from openai import OpenAI
+
+from analyze_false_negatives import extract_false_negatives
 
 from run_prompt_type_training import (
     build_request,
@@ -45,14 +48,22 @@ COLUMNS = [
 ]
 
 
-def call_model(client: OpenAI, model: str, request_text: str) -> str:
-    import json
-
+def call_model(
+    client: OpenAI,
+    model: str,
+    request_text: str,
+) -> str:
     response = client.chat.completions.create(
         model=model,
         messages=[
-            {"role": "system", "content": "Return strict JSON only."},
-            {"role": "user", "content": request_text},
+            {
+                "role": "system",
+                "content": "Return strict JSON only.",
+            },
+            {
+                "role": "user",
+                "content": request_text,
+            },
         ],
         temperature=0.0,
         max_completion_tokens=16384,
@@ -68,14 +79,18 @@ def call_model(client: OpenAI, model: str, request_text: str) -> str:
         )
 
     if not content or not content.strip():
-        raise ValueError("Model returned an empty response.")
+        raise ValueError(
+            "Model returned an empty response."
+        )
 
     result = json.loads(content)
 
     if not isinstance(result, dict) or not isinstance(
         result.get("findings"), list
     ):
-        raise ValueError("Invalid model response structure.")
+        raise ValueError(
+            "Invalid model response structure."
+        )
 
     return content
 
@@ -84,18 +99,31 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
 
     parser.add_argument(
-        "--prompt-file", type=Path, default=DEFAULT_PROMPT
+        "--prompt-file",
+        type=Path,
+        default=DEFAULT_PROMPT,
     )
+
     parser.add_argument(
-        "--patent-dir", type=Path, default=DEFAULT_PATENT_DIR
+        "--patent-dir",
+        type=Path,
+        default=DEFAULT_PATENT_DIR,
     )
+
     parser.add_argument(
-        "--ground-truth", type=Path, default=DEFAULT_GROUND_TRUTH
+        "--ground-truth",
+        type=Path,
+        default=DEFAULT_GROUND_TRUTH,
     )
+
     parser.add_argument(
-        "--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR
+        "--output-dir",
+        type=Path,
+        default=DEFAULT_OUTPUT_DIR,
     )
+
     parser.add_argument("--model", default=None)
+
     parser.add_argument(
         "--patent-ids",
         default=None,
@@ -124,7 +152,9 @@ def main() -> None:
     ).strip()
 
     if not prompt_text:
-        raise ValueError("The custom prompt file is empty.")
+        raise ValueError(
+            "The custom prompt file is empty."
+        )
 
     docs = load_patent_docs(args.patent_dir)
 
@@ -150,7 +180,9 @@ def main() -> None:
         ]
 
     if not docs:
-        raise ValueError("No patent documents selected.")
+        raise ValueError(
+            "No patent documents selected."
+        )
 
     gt = load_lawsuit(args.ground_truth)
 
@@ -179,12 +211,15 @@ def main() -> None:
     load_dotenv(REPO_ROOT / ".env")
 
     api_key = os.getenv("OPENAI_API_KEY")
+
     api_base = os.getenv(
         "OPENAI_API_BASE",
         "https://api.openai.com/v1",
     )
+
     model = args.model or os.getenv(
-        "OPENAI_MODEL", "gpt-4o-mini"
+        "OPENAI_MODEL",
+        "gpt-4o-mini",
     )
 
     if not api_key:
@@ -212,6 +247,7 @@ def main() -> None:
         "matches.csv",
         "predictions.csv",
         "run_manifest.csv",
+        "false_negatives.csv",
     ]:
         (args.output_dir / filename).unlink(
             missing_ok=True
@@ -224,12 +260,12 @@ def main() -> None:
             flush=True,
         )
 
-        request_text = build_request(
-            prompt_text,
-            doc.text,
-        )
-
         try:
+            request_text = build_request(
+                prompt_text,
+                doc.text,
+            )
+
             raw = call_model(
                 client,
                 model,
@@ -246,6 +282,7 @@ def main() -> None:
                 claim = normalize_claim(
                     finding.get("claim", "")
                 )
+
                 phrase = clean_text(
                     finding.get("phrase", "")
                 )
@@ -283,7 +320,10 @@ def main() -> None:
                 ),
             })
 
-            print(f"  ERROR: {exc}", flush=True)
+            print(
+                f"  ERROR: {exc}",
+                flush=True,
+            )
 
         # Save partial progress for diagnostics.
         pd.DataFrame(
@@ -317,10 +357,29 @@ def main() -> None:
         .reset_index(drop=True)
     )
 
-    metrics, audit, _ = metric_row(
+    # Score the predictions.
+    metrics, audit, matched_gt = metric_row(
         "custom_claim_construction",
         gt_eval,
         predictions,
+    )
+
+    # Extract individual false negatives.
+    false_negatives = extract_false_negatives(
+        gt_eval,
+        predictions,
+        matched_gt,
+        "custom_claim_construction",
+    )
+
+    if len(false_negatives) != metrics["missed_ground_truth"]:
+        raise RuntimeError(
+            "False-negative count does not match evaluation metrics."
+        )
+
+    false_negatives.to_csv(
+        args.output_dir / "false_negatives.csv",
+        index=False,
     )
 
     predictions.to_csv(
@@ -354,6 +413,12 @@ def main() -> None:
     print(f"Precision:          {metrics['precision']:.2%}")
     print(f"Recall:             {metrics['recall']:.2%}")
     print(f"F1:                 {metrics['f1']:.2%}")
+
+    print(
+        "\nFalse-negative report: "
+        f"{args.output_dir / 'false_negatives.csv'}"
+    )
+
     print(f"\nSaved outputs to: {args.output_dir}")
 
 

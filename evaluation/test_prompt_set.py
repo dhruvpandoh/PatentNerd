@@ -19,6 +19,8 @@ import pandas as pd
 from dotenv import load_dotenv
 from openai import OpenAI
 
+from analyze_false_negatives import extract_false_negatives
+
 from run_prompt_type_training import (
     build_request,
     clean_text,
@@ -171,7 +173,9 @@ def main() -> None:
         ]
 
     if not docs:
-        raise ValueError("No patent documents selected.")
+        raise ValueError(
+            "No patent documents selected."
+        )
 
     gt = load_lawsuit(args.ground_truth)
 
@@ -197,6 +201,7 @@ def main() -> None:
     print(f"Selected patents: {len(docs)}")
     print(f"Ground-truth terms: {len(gt_eval)}")
     print(f"Number of prompts: {len(prompt_texts)}")
+
     print(
         f"Total model calls: "
         f"{len(prompt_texts) * len(docs)}"
@@ -240,6 +245,8 @@ def main() -> None:
         "combined_predictions.csv",
         "predictions_by_prompt.csv",
         "run_manifest.csv",
+        "false_negatives_by_prompt.csv",
+        "combined_false_negatives.csv",
     ]:
         (args.output_dir / filename).unlink(
             missing_ok=True
@@ -315,7 +322,10 @@ def main() -> None:
                     ),
                 })
 
-                print(f"  ERROR: {exc}", flush=True)
+                print(
+                    f"  ERROR: {exc}",
+                    flush=True,
+                )
 
             # Save partial progress for diagnostics.
             pd.DataFrame(
@@ -359,6 +369,7 @@ def main() -> None:
 
     metric_rows = []
     audits = []
+    false_negative_frames = []
 
     # Score each prompt against the same ground truth.
     for label in prompt_texts:
@@ -366,7 +377,7 @@ def main() -> None:
             by_prompt["prompt_type"] == label
         ].reset_index(drop=True)
 
-        metrics, audit, _ = metric_row(
+        metrics, audit, matched_gt = metric_row(
             label,
             gt_eval,
             predictions,
@@ -375,18 +386,65 @@ def main() -> None:
         metric_rows.append(metrics)
         audits.extend(audit)
 
+        # Extract false negatives for this individual prompt.
+        false_negatives = extract_false_negatives(
+            gt_eval,
+            predictions,
+            matched_gt,
+            label,
+        )
+
+        if len(false_negatives) != metrics["missed_ground_truth"]:
+            raise RuntimeError(
+                f"False-negative count mismatch for prompt {label}."
+            )
+
+        false_negative_frames.append(
+            false_negatives
+        )
+
     # Score the deduplicated union.
     union_for_match = union.assign(
         prompt_type="union"
     )
 
-    combined_metrics, union_audit, _ = metric_row(
+    combined_metrics, union_audit, matched_gt = metric_row(
         "union_of_prompts",
         gt_eval,
         union_for_match,
     )
 
     metric_rows.append(combined_metrics)
+
+    # Extract false negatives for the entire prompt set.
+    combined_false_negatives = extract_false_negatives(
+        gt_eval,
+        union_for_match,
+        matched_gt,
+        "union_of_prompts",
+    )
+
+    if len(combined_false_negatives) != combined_metrics[
+        "missed_ground_truth"
+    ]:
+        raise RuntimeError(
+            "Combined false-negative count does not match metrics."
+        )
+
+    # Export false negatives for every individual prompt.
+    pd.concat(
+        false_negative_frames,
+        ignore_index=True,
+    ).to_csv(
+        args.output_dir / "false_negatives_by_prompt.csv",
+        index=False,
+    )
+
+    # Export false negatives remaining after combining all prompts.
+    combined_false_negatives.to_csv(
+        args.output_dir / "combined_false_negatives.csv",
+        index=False,
+    )
 
     by_prompt.to_csv(
         args.output_dir / "predictions_by_prompt.csv",
@@ -433,6 +491,16 @@ def main() -> None:
         print(f"  Precision:       {metrics['precision']:.2%}")
         print(f"  Recall:          {metrics['recall']:.2%}")
         print(f"  F1:              {metrics['f1']:.2%}")
+
+    print("\nFalse-negative reports:")
+
+    print(
+        f"  {args.output_dir / 'false_negatives_by_prompt.csv'}"
+    )
+
+    print(
+        f"  {args.output_dir / 'combined_false_negatives.csv'}"
+    )
 
     print(f"\nSaved outputs to: {args.output_dir}")
 
