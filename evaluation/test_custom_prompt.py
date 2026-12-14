@@ -66,6 +66,7 @@ def call_model(
             },
         ],
         temperature=0.0,
+        seed=42,
         max_completion_tokens=16384,
         response_format={"type": "json_object"},
     )

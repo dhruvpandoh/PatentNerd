@@ -736,6 +736,7 @@ def run_prompts(
                     },
                 ],
                 temperature=0.0,
+                seed=42,
                 response_format={
                     "type": "json_object"
                 },
