@@ -18,6 +18,7 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 from analyze_false_negatives import extract_false_negatives
+from flag_analysis import criterion_map, capture_flags, export_reports, REPORT_FILES
 
 from run_prompt_type_training import (
     build_request,
@@ -124,6 +125,7 @@ def main() -> None:
     )
 
     parser.add_argument("--model", default=None)
+    parser.add_argument("--trace-flags", action="store_true")
 
     parser.add_argument(
         "--patent-ids",
@@ -156,6 +158,9 @@ def main() -> None:
         raise ValueError(
             "The custom prompt file is empty."
         )
+
+    if args.trace_flags:
+        criterion_map(prompt_text)
 
     docs = load_patent_docs(args.patent_dir)
 
@@ -236,6 +241,7 @@ def main() -> None:
 
     rows = []
     manifest = []
+    trace_rows = []
 
     args.output_dir.mkdir(
         parents=True,
@@ -244,6 +250,7 @@ def main() -> None:
 
     # Remove stale outputs before beginning a new experiment.
     for filename in [
+        *REPORT_FILES,
         "metrics.csv",
         "matches.csv",
         "predictions.csv",
@@ -265,6 +272,7 @@ def main() -> None:
             request_text = build_request(
                 prompt_text,
                 doc.text,
+                trace_flags=args.trace_flags,
             )
 
             raw = call_model(
@@ -300,6 +308,8 @@ def main() -> None:
                     "phrase_within_claim": phrase,
                 })
 
+                if args.trace_flags:
+                    trace_rows.extend(capture_flags(rows[-1], finding, criterion_map(prompt_text), doc.text))
                 valid += 1
 
             manifest.append({
@@ -402,6 +412,8 @@ def main() -> None:
         args.output_dir / "run_manifest.csv",
         index=False,
     )
+
+    export_reports(audit, trace_rows, args.output_dir, args.trace_flags)
 
     print("\nCUSTOM PROMPT METRICS\n")
     print(f"Model:              {model}")

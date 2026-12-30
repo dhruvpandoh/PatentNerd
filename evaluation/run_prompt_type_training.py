@@ -544,7 +544,25 @@ def load_patent_docs(
 def build_request(
     prompt_text: str,
     document: str,
+    *,
+    trace_flags: bool = False,
 ) -> str:
+    extra_fields = (
+        ',\n      "criterion_ids": ["C1"],\n'
+        '      "claim_clause": "exact supporting clause",\n'
+        '      "reason": "short explanation"'
+        if trace_flags else ""
+    )
+    extra_rules = (
+        "\n- Trace mode: use the extended JSON schema even if the prompt "
+        "requests fewer output fields."
+        "\n- List the labelled criteria that justify the finding. "
+        "Use [] if none applies; never invent criterion IDs."
+        "\n- claim_clause must be an exact passage from the identified claim "
+        "containing the flagged phrase."
+        "\n- reason must briefly explain why the identified criteria apply."
+        if trace_flags else ""
+    )
     return f"""
 {prompt_text}
 
@@ -555,7 +573,7 @@ with exactly this structure:
   "findings": [
     {{
       "claim": "1",
-      "phrase": "exact phrase from the claim"
+      "phrase": "exact phrase from the claim"{extra_fields}
     }}
   ]
 }}
@@ -566,7 +584,7 @@ Rules:
 - claim must contain the claim number.
 - phrase must be a short exact quotation from the claim.
 - Do not paraphrase the phrase.
-- One item per distinct claim/phrase issue.
+- One item per distinct claim/phrase issue.{extra_rules}
 - If nothing is found, return:
   {{"findings": []}}
 - Do not include Markdown or commentary.

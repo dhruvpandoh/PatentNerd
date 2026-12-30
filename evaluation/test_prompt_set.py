@@ -20,6 +20,7 @@ from dotenv import load_dotenv
 from openai import OpenAI
 
 from analyze_false_negatives import extract_false_negatives
+from flag_analysis import criterion_map, capture_flags, export_reports, REPORT_FILES
 
 from run_prompt_type_training import (
     build_request,
@@ -92,6 +93,7 @@ def main() -> None:
     )
 
     parser.add_argument("--model", default=None)
+    parser.add_argument("--trace-flags", action="store_true")
 
     parser.add_argument(
         "--patent-ids",
@@ -148,6 +150,10 @@ def main() -> None:
             )
 
         prompt_texts[path.stem] = content
+
+    if args.trace_flags:
+        for text in prompt_texts.values():
+            criterion_map(text)
 
     docs = load_patent_docs(args.patent_dir)
 
@@ -231,6 +237,7 @@ def main() -> None:
 
     rows = []
     manifest = []
+    trace_rows = []
 
     args.output_dir.mkdir(
         parents=True,
@@ -239,6 +246,7 @@ def main() -> None:
 
     # Remove stale outputs before beginning a new experiment.
     for filename in [
+        *REPORT_FILES,
         "metrics.csv",
         "combined_matches.csv",
         "matches_by_prompt.csv",
@@ -264,6 +272,7 @@ def main() -> None:
                 request_text = build_request(
                     prompt_text,
                     doc.text,
+                    trace_flags=args.trace_flags,
                 )
 
                 raw = call_model(
@@ -299,6 +308,8 @@ def main() -> None:
                         "phrase_within_claim": phrase,
                     })
 
+                    if args.trace_flags:
+                        trace_rows.extend(capture_flags(rows[-1], finding, criterion_map(prompt_text), doc.text))
                     valid += 1
 
                 manifest.append({
@@ -475,6 +486,9 @@ def main() -> None:
         args.output_dir / "run_manifest.csv",
         index=False,
     )
+
+    export_reports(audits, trace_rows, args.output_dir, args.trace_flags, by_prompt=True)
+    export_reports(union_audit, trace_rows, args.output_dir, args.trace_flags, combined=True)
 
     print("\nPROMPT SET METRICS\n")
     print(f"Model:              {model}")
